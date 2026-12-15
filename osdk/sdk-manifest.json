@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-751-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco7515",
+  "ontologySha256": "e40c0578ee23169acb1611494571c09bc766f66b5a2eb91d7665232b18a9b0a1",
+  "ontologyMetadataSha256": "691917e698cb9ef94fd9a5ced7ed62be9416418af48beaa38090f4078108da10",
+  "sdkTreeSha256": "de59da64e2700d85e05804033808de259f350f3475bef59b78a224420bf1c2f2",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "ee7337a8ded28276f4fbbd044e4063881c8ebf3e4a389e32985657ad9937d729"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "119dee4e289ed6b2b9e23bd577f35a117c09548be6f4c54b67115aaf9f80db49"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "c50c0270fdb961f89f18106d63361573cf8bd92930b5a19dda329d80c515f333"
+    },
+    {
+      "path": "sdk/ontology/actions/approveTasterProfile.ts",
+      "sha256": "7125cb6421536d3abdcdb93bb068aee990cd8576e27c0921e10739fb6da043a0"
+    },
+    {
+      "path": "sdk/ontology/actions/issueGovernorDecision.ts",
+      "sha256": "f1597f0c96a29dd03f1967b4a8ff4909896481c4d8b26cf864b29b53feb63517"
+    },
+    {
+      "path": "sdk/ontology/actions/logSampleIntake.ts",
+      "sha256": "aab68d40624c4453a7b2317bcb1ca1aacb1d75a899651256dfe39bf273cf89c2"
+    },
+    {
+      "path": "sdk/ontology/actions/recordGradeResult.ts",
+      "sha256": "381e5db1dee05c41cbcb6d32a6ab5245284f31bb297bf564540cea287d75c3d8"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleTastingSession.ts",
+      "sha256": "5cfeb55f8400013222aeea5c7cd31503f51984e77a92a667d9d2d4f20f115783"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "7500f3d36a7a321b203b50421cbb2c86753c5c5f4a55ce0772ed9cf329fa0d37"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "56dc5462de624c034356a9ed6fbbe8ecd56f9040f252eb3da3e791d1b3dd5ec2"
+    },
+    {
+      "path": "sdk/ontology/objects/FacilityRecord.ts",
+      "sha256": "4f96d2b8de59740f41815ec0ef4f4aee362a3e4f42494c991f90b5459c3665e0"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "841cb326aa4fc82e09bfad5cbe47013fdfe79965b26a783e5b9f1b82297e9e51"
+    },
+    {
+      "path": "sdk/ontology/objects/GradeResult.ts",
+      "sha256": "93fa4480d301393571e3ef0acb940b0b4397865ccdbbbb97d89c27b43e8e0481"
+    },
+    {
+      "path": "sdk/ontology/objects/SampleIntakeRecord.ts",
+      "sha256": "75ccde3afd282f6e9b8069652be40fb0df93fd2d4deb1ac6938384fe328f8b50"
+    },
+    {
+      "path": "sdk/ontology/objects/TasterProfile.ts",
+      "sha256": "36fefd31dbc4b74e78360e6a60cc58db36a15eda95c4f20180ed3e34d48e917f"
+    },
+    {
+      "path": "sdk/ontology/objects/TastingSession.ts",
+      "sha256": "8d09211f4a0a34f556d096b1f4a56adf0822324e0ba166e7afd8924cd2205b2d"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
