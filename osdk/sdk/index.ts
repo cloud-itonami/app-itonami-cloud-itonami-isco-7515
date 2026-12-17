@@ -1,22 +1,16 @@
-export {
-  approveTasterProfile,
-  issueGovernorDecision,
-  logSampleIntake,
-  recordGradeResult,
-  scheduleTastingSession,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  FacilityRecord,
-  GovernorDecision,
-  GradeResult,
-  SampleIntakeRecord,
-  TasterProfile,
-  TastingSession,
+  RepositoryAnchor,
+  Isco7515ConceptNode,
+  Isco7515CrosswalkEdge,
+  Isco7515Receipt,
+  Isco7515SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
